@@ -26,6 +26,7 @@
     RGPD
     Recherche d'API pour l'affichage des informations des match à l'accueil
     Recherche d'une solution d'hébergement pour les photos
+    Continuer la découverte / prise en main de React Native
 
 
 ## Problème
