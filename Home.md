@@ -7,4 +7,4 @@
 - Catégorie Vote : Les supporters pourront voter pour l'homme du match.
 - Catégorie Ola : Déclenchement automatique du flash lors d'une ola 
 
-2) Création d'un site en ligne pour l'admin afin qu'il puisse mettre à jour les joueurs de la feuille de match et sélectionner les photos prise par les supporters pour le concours des plus belles photos.
+2) Création d'un site en ligne pour l'admin afin qu'il puisse mettre à jour les joueurs du TFC et sélectionner les photos prise par les supporters pour le concours des plus belles photos / ou pour le Top photo des supporters.
